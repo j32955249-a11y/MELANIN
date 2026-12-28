@@ -7,7 +7,7 @@ export default function Faq() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="scroll-mt-24 bg-linen/40 py-20 sm:py-28">
+    <section id="faq" className="scroll-mt-24 bg-cream py-20 sm:py-28">
       <div className="mx-auto max-w-3xl px-5 sm:px-8">
         <motion.div
           initial={{ opacity: 0, y: 32 }}
@@ -19,7 +19,7 @@ export default function Faq() {
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-olive">
             FAQ
           </p>
-          <h2 className="font-serif text-3xl leading-tight sm:text-4xl md:text-5xl">
+          <h2 className="font-serif text-3xl leading-tight text-espresso sm:text-4xl md:text-5xl">
             Częste pytania
           </h2>
         </motion.div>
@@ -36,14 +36,14 @@ export default function Faq() {
             return (
               <div
                 key={item.question}
-                className="overflow-hidden rounded-2xl bg-white shadow-[0_2px_16px_rgba(30,29,27,0.05)]"
+                className="overflow-hidden rounded-2xl border border-espresso/10 bg-linen shadow-[0_4px_24px_rgba(0,0,0,0.3)] transition-colors duration-200 hover:border-olive/30"
               >
                 <button
                   onClick={() => setOpen(isOpen ? null : i)}
                   className="flex w-full items-center justify-between gap-4 p-6 text-left sm:p-7"
                   aria-expanded={isOpen}
                 >
-                  <span className="font-serif text-base sm:text-lg">
+                  <span className="font-serif text-base text-espresso sm:text-lg">
                     {item.question}
                   </span>
                   <Plus
@@ -60,7 +60,7 @@ export default function Faq() {
                   }`}
                 >
                   <div className="overflow-hidden">
-                    <p className="px-6 pb-6 text-sm leading-relaxed text-olive-dark sm:px-7 sm:text-base">
+                    <p className="px-6 pb-6 text-sm leading-relaxed text-espresso/70 sm:px-7 sm:text-base">
                       {item.answer}
                     </p>
                   </div>
