@@ -1,6 +1,13 @@
 import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
-import { booksyUrl, gallery } from '@/data/salon';
+import { booksyUrl } from '@/data/salon';
+
+const galleryItems = [
+  { image: '/1.jpg', alt: 'Efekt koloryzacji w MELANIN feat. Barber' },
+  { image: '/2.jpg', alt: 'Stylizacja i pielęgnacja włosów' },
+  { image: '/3.jpg', alt: 'Fale i rozjaśnianie blond' },
+  { image: '/4.jpg', alt: 'Różowe pasma i modelowanie' },
+];
 
 export default function Gallery() {
   return (
@@ -24,7 +31,7 @@ export default function Gallery() {
       </motion.div>
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {gallery.map((item, i) => (
+        {galleryItems.map((item, i) => (
           <motion.div
             key={item.image}
             initial={{ opacity: 0, y: 24 }}
