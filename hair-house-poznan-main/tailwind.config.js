@@ -4,14 +4,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        cream: '#F7F5F2',
-        espresso: '#1E1D1B',
+        // Główne tło (zamiast jasnego kremu — głęboki antracyt)
+        cream: '#0F0F0F',
+        // Tekst główny i ciemne akcenty (zamiast ciemnego brązu — kość słoniowa)
+        espresso: '#F5F3EF',
+        // Akcenty (ciepły mosiądz / koniakowe złoto)
         olive: {
-          DEFAULT: '#6E6A5E',
-          dark: '#4A4740',
-          light: '#8A8578',
+          DEFAULT: '#C29B61',
+          dark: '#A07C46',
+          light: '#D8B986',
         },
-        linen: '#E5E0D8',
+        // Karty, tła sekcji i linie podziału (ciemny węgiel)
+        linen: '#1A1A1A',
       },
       fontFamily: {
         serif: ['"DM Serif Display"', 'Georgia', 'serif'],
