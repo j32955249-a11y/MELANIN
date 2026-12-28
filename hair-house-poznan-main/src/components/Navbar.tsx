@@ -60,12 +60,12 @@ export default function Navbar() {
         </a>
       </nav>
 
-      <div className="flex flex-wrap justify-center gap-1 pb-2 text-espresso/80 md:hidden">
+      <div className="flex items-center justify-center gap-1 overflow-x-auto whitespace-nowrap px-2 pb-2.5 text-espresso/80 md:hidden">
         {links.map((l) => (
           <a
             key={l.href}
             href={l.href}
-            className="rounded-full px-3 py-1 text-xs font-medium transition-colors hover:bg-espresso/10 hover:text-olive"
+            className="shrink-0 rounded-full px-2 py-1 text-[11px] font-medium transition-colors hover:bg-espresso/10 hover:text-olive"
           >
             {l.label}
           </a>
