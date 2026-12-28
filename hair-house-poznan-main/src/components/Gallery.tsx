@@ -3,10 +3,10 @@ import { ArrowUpRight } from 'lucide-react';
 import { booksyUrl } from '@/data/salon';
 
 const galleryItems = [
-  { image: '/1.jpg', alt: 'Efekt koloryzacji w MELANIN feat. Barber' },
-  { image: '/2.jpg', alt: 'Stylizacja i pielęgnacja włosów' },
-  { image: '/3.jpg', alt: 'Fale i rozjaśnianie blond' },
-  { image: '/4.jpg', alt: 'Różowe pasma i modelowanie' },
+  { image: '/1.jpg.png', alt: 'Efekt koloryzacji w MELANIN feat. Barber' },
+  { image: '/2.jpg.png', alt: 'Stylizacja i pielęgnacja włosów' },
+  { image: '/3.jpg.png', alt: 'Fale i rozjaśnianie blond' },
+  { image: '/4.jpg.png', alt: 'Różowe pasma i modelowanie' },
 ];
 
 export default function Gallery() {
