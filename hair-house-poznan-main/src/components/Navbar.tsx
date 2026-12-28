@@ -4,6 +4,8 @@ import { booksyUrl } from '@/data/salon';
 
 const links = [
   { label: 'Usługi', href: '#cennik' },
+  { label: 'Galeria', href: '#galeria' },
+  { label: 'Przed i po', href: '#przed-po' },
   { label: 'Zespół', href: '#zespol' },
   { label: 'FAQ', href: '#faq' },
   { label: 'Kontakt', href: '#kontakt' },
@@ -58,7 +60,7 @@ export default function Navbar() {
         </a>
       </nav>
 
-      <div className="flex justify-center gap-2 pb-2 text-espresso/80 md:hidden">
+      <div className="flex flex-wrap justify-center gap-1 pb-2 text-espresso/80 md:hidden">
         {links.map((l) => (
           <a
             key={l.href}
