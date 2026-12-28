@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
-import { motion } from 'framer-motion';
 import { Star } from 'lucide-react';
-import { booksyUrl, rating } from '@/data/salon';
+import { booksyUrl } from '@/data/salon';
 
 const links = [
   { label: 'Usługi', href: '#cennik' },
@@ -22,30 +21,26 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-cream/85 backdrop-blur-md border-b border-linen shadow-[0_1px_0_rgba(30,29,27,0.02)]'
-          : 'bg-transparent'
+          ? 'border-b border-espresso/10 bg-cream/90 backdrop-blur-md shadow-[0_4px_24px_rgba(0,0,0,0.4)]'
+          : 'bg-gradient-to-b from-cream/70 to-transparent'
       }`}
     >
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8 py-4">
+      <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
         <a
           href="#top"
-          className={`font-serif text-lg sm:text-xl tracking-wide transition-colors duration-300 ${
-            scrolled ? 'text-espresso' : 'text-cream'
-          }`}
+          className="font-serif text-lg tracking-wide text-espresso transition-colors duration-300 hover:text-olive sm:text-xl"
         >
-          HAIR&nbsp;HOUSE
+          MELANIN
         </a>
 
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden items-center gap-8 md:flex">
           {links.map((l) => (
             <a
               key={l.href}
               href={l.href}
-              className={`text-sm font-medium transition-colors duration-300 hover:opacity-70 ${
-                scrolled ? 'text-espresso' : 'text-cream/90'
-              }`}
+              className="text-sm font-medium text-espresso/85 transition-colors duration-300 hover:text-olive"
             >
               {l.label}
             </a>
@@ -56,25 +51,19 @@ export default function Navbar() {
           href={booksyUrl}
           target="_blank"
           rel="noreferrer"
-          className="group inline-flex items-center gap-2 rounded-full bg-espresso px-5 py-2.5 text-sm font-semibold text-cream transition-all duration-300 hover:bg-olive hover:shadow-lg"
+          className="group inline-flex items-center gap-2 rounded-full bg-olive px-5 py-2.5 text-sm font-semibold text-cream transition-all duration-300 hover:bg-olive-light hover:shadow-lg"
         >
           <Star className="h-3.5 w-3.5 fill-current" />
           Rezerwacja Booksy
         </a>
       </nav>
 
-      <div
-        className={`md:hidden flex justify-center gap-2 pb-2 transition-colors duration-300 ${
-          scrolled ? 'text-olive' : 'text-cream/80'
-        }`}
-      >
+      <div className="flex justify-center gap-2 pb-2 text-espresso/80 md:hidden">
         {links.map((l) => (
           <a
             key={l.href}
             href={l.href}
-            className={`rounded-full px-3 py-1 text-xs font-medium transition-colors ${
-              scrolled ? 'hover:bg-linen' : 'hover:bg-white/10'
-            }`}
+            className="rounded-full px-3 py-1 text-xs font-medium transition-colors hover:bg-espresso/10 hover:text-olive"
           >
             {l.label}
           </a>
