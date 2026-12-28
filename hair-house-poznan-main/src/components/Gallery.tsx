@@ -61,8 +61,8 @@ export default function Gallery() {
               alt={item.alt}
               className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-4 pt-12">
-              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-cream">
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent p-4 pt-14">
+              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-white">
                 {item.label}
               </span>
             </div>
