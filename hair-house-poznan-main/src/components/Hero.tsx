@@ -3,6 +3,7 @@ import { Star, MapPin } from 'lucide-react';
 import { booksyUrl, hero, rating } from '@/data/salon';
 
 const heroImage = '/hero.jpg.png';
+
 export default function Hero() {
   return (
     <section
@@ -18,14 +19,14 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-cream/85 via-cream/65 to-cream" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-4xl px-6 pb-20 pt-28 text-center">
+      <div className="relative z-10 mx-auto max-w-4xl px-6 pb-20 pt-36 text-center sm:pt-28">
         <motion.p
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
-          className="mb-6 inline-flex items-center gap-2 rounded-full border border-olive/40 bg-cream/60 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-olive-light backdrop-blur-sm"
+          className="mb-6 inline-flex items-center gap-2 rounded-full border border-olive/40 bg-cream/60 px-4 py-1.5 text-[11px] font-medium uppercase tracking-[0.15em] text-olive-light backdrop-blur-sm sm:text-xs sm:tracking-[0.18em]"
         >
-          <MapPin className="h-3.5 w-3.5 text-olive" />
+          <MapPin className="h-3.5 w-3.5 shrink-0 text-olive" />
           {hero.eyebrow}
         </motion.p>
 
