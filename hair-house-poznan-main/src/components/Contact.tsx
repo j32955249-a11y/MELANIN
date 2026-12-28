@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import {
   Phone,
   MapPin,
-  Instagram,
+  Facebook,
   Copy,
   Check,
   Star,
@@ -69,7 +69,7 @@ export default function Contact() {
               <Star className="h-4 w-4 fill-current" />
               Zarezerwuj na Booksy
             </a>
-            <p className="mt-5 inline-flex items-center gap-2 text-sm text-espresso/70">
+            <p className="mt-4 flex items-center gap-2 text-sm text-espresso/70">
               <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
               {rating.score.toFixed(1)} / 5.0 · {rating.count} opinii na{' '}
               {rating.source}
@@ -156,9 +156,9 @@ export default function Contact() {
               className="group flex items-center justify-between rounded-2xl border border-espresso/15 bg-linen p-6 transition-all duration-300 hover:border-olive/50 hover:bg-espresso/[0.04]"
             >
               <span className="flex items-center gap-3">
-                <Instagram className="h-5 w-5 text-olive" />
+                <Facebook className="h-5 w-5 text-olive" />
                 <span className="font-serif text-lg text-espresso">
-                  MELANIN feat. Barber — Social Media
+                  MELANIN feat. Barber — Facebook
                 </span>
               </span>
               <ArrowUpRight className="h-5 w-5 text-espresso/60 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-espresso" />
