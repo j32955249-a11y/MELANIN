@@ -39,8 +39,7 @@ export const bento = {
     title: "Strefa Damska & Koloryzacja",
     description:
       "Strzyżenia, modelowania, Air Touch, Baleyage, dekoloryzacje, nanoplastyka oraz regeneracje Olaplex i Honma Tokyo.",
-    image:
-      "https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    image: "/bento-damska.jpg.png",
   },
   hairSpa: {
     title: "Barber, Paznokcie & Masaż",
