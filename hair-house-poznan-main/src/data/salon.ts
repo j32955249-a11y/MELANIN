@@ -55,25 +55,73 @@ export const bento = {
 
 export const team = [
   {
-    name: "Yana",
-    initials: "Y",
-    role: "Barber & Stylistka",
+    name: "Julia",
+    initials: "J",
+    role: "Fryzjer",
     description:
-      "Specjalistka od cięć barberskich (Fade, Crop), strzyżeń nożyczkami, combo włosy & broda oraz odsiwiania.",
+      "Damsko-Męski. Stylistka z pasją, która chętnie doradzi i ze starannością wykona wybraną usługę.",
+  },
+  {
+    name: "Sofia",
+    initials: "S",
+    role: "Fryzjer",
+    description:
+      "Stylistka fryzur dbająca o precyzyjne cięcia i dopracowane wykończenie.",
+  },
+  {
+    name: "Helena",
+    initials: "H",
+    role: "Fryzjer / Barberka",
+    description:
+      "Doświadczona barberka, oferująca profesjonalne strzyżenie i stylizacje.",
+  },
+  {
+    name: "Jana",
+    initials: "J",
+    role: "Fryzjer",
+    description:
+      "Stylist fryzjer z niezwykłym talentem i złotymi rękami!",
+  },
+  {
+    name: "Ania",
+    initials: "A",
+    role: "Manicure",
+    description:
+      "Kreatywna specjalistka manicure i pedicure, gwarantująca perfekcyjny efekt oraz relaksującą atmosferę.",
+  },
+  {
+    name: "Inessa",
+    initials: "I",
+    role: "Nails",
+    description: "Manicure, pedicure.",
+  },
+  {
+    name: "Yaryna",
+    initials: "Y",
+    role: "Makijaż",
+    description:
+      "Twoje piękno w rękach profesjonalistki z 10-letnim stażem.",
+  },
+  {
+    name: "Daria",
+    initials: "D",
+    role: "Rzęsy",
+    description:
+      "Doświadczona stylistka z pasją do swojej pracy.",
   },
   {
     name: "Olga",
     initials: "O",
-    role: "Masażystka",
+    role: "Masaż",
     description:
-      "Masaże relaksacyjne, leczniczo-profilaktyczne, limfatyczne, ogniowe oraz ekspresowe terapie.",
+      "Masaż, po którym poczujesz różnicę – już po pierwszym razie!",
   },
   {
-    name: "Zespół Melanin",
-    initials: "M",
-    role: "Fryzjerstwo & Beauty",
+    name: "Anna Nazarova",
+    initials: "AN",
+    role: "Elektroepilacja",
     description:
-      "Kompleksowa opieka w zakresie koloryzacji, regeneracji włosów, manicure, pedicure oraz stylizacji brwi i rzęs.",
+      "Wykwalifikowana specjalistka elektroepilacji, dbająca o najwyższą precyzję i pełen komfort każdego zabiegu.",
   },
 ];
 
