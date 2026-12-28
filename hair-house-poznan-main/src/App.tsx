@@ -4,6 +4,7 @@ import Marquee from '@/components/Marquee';
 import Bento from '@/components/Bento';
 import Pricing from '@/components/Pricing';
 import Gallery from '@/components/Gallery';
+import BeforeAfter from '@/components/BeforeAfter';
 import Team from '@/components/Team';
 import Faq from '@/components/Faq';
 import Contact from '@/components/Contact';
@@ -18,6 +19,7 @@ function App() {
         <Bento />
         <Pricing />
         <Gallery />
+        <BeforeAfter />
         <Team />
         <Faq />
         <Contact />
