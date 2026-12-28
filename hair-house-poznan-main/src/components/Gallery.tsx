@@ -3,10 +3,26 @@ import { ArrowUpRight } from 'lucide-react';
 import { booksyUrl } from '@/data/salon';
 
 const galleryItems = [
-  { image: '/1.jpg.png', alt: 'Efekt koloryzacji w MELANIN feat. Barber' },
-  { image: '/2.jpg.png', alt: 'Stylizacja i pielęgnacja włosów' },
-  { image: '/3.jpg.png', alt: 'Fale i rozjaśnianie blond' },
-  { image: '/4.jpg.png', alt: 'Różowe pasma i modelowanie' },
+  {
+    image: '/1.jpg.png',
+    label: 'Barber & Fade',
+    alt: 'Męskie strzyżenie fade w MELANIN feat. Barber',
+  },
+  {
+    image: '/2.jpg.png',
+    label: 'Manicure',
+    alt: 'Stylizacja paznokci manicure w MELANIN feat. Barber',
+  },
+  {
+    image: '/3.jpg.png',
+    label: 'Stylizacja rzęs',
+    alt: 'Przedłużanie i stylizacja rzęs w MELANIN feat. Barber',
+  },
+  {
+    image: '/4.jpg.png',
+    label: 'Koloryzacja blond',
+    alt: 'Koloryzacja blond i cięcie bob w MELANIN feat. Barber',
+  },
 ];
 
 export default function Gallery() {
@@ -45,6 +61,11 @@ export default function Gallery() {
               alt={item.alt}
               className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-4 pt-12">
+              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-cream">
+                {item.label}
+              </span>
+            </div>
           </motion.div>
         ))}
       </div>
