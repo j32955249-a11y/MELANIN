@@ -2,8 +2,7 @@ import { motion } from 'framer-motion';
 import { Star, MapPin } from 'lucide-react';
 import { booksyUrl, hero, rating } from '@/data/salon';
 
-const heroImage = '/hero.jpg';
-
+const heroImage = '/hero.jpg.png';
 export default function Hero() {
   return (
     <section
