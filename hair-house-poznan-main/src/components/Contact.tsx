@@ -15,6 +15,8 @@ import {
   district,
   instagramUrl,
   mapsUrl,
+  nailsPhone,
+  nailsPhoneHref,
   phone,
   phoneHref,
   rating,
@@ -95,22 +97,40 @@ export default function Contact() {
             </a>
 
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-              <a
-                href={phoneHref}
-                className="group rounded-2xl border border-espresso/15 bg-linen p-6 transition-all duration-300 hover:border-olive/50 hover:bg-espresso/[0.04]"
-              >
+              <div className="rounded-2xl border border-espresso/15 bg-linen p-6">
                 <span className="flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.15em] text-olive">
                   <Phone className="h-4 w-4" />
                   Telefon
                 </span>
-                <span className="mt-3 block font-serif text-lg text-espresso sm:text-xl">
-                  {phone}
-                </span>
-              </a>
+                <div className="mt-3 flex flex-col gap-3">
+                  <a
+                    href={phoneHref}
+                    className="group block transition-colors hover:text-olive"
+                  >
+                    <span className="block text-[11px] font-semibold uppercase tracking-[0.15em] text-espresso/55">
+                      Fryzjer
+                    </span>
+                    <span className="font-serif text-lg text-espresso group-hover:text-olive sm:text-xl">
+                      {phone}
+                    </span>
+                  </a>
+                  <a
+                    href={nailsPhoneHref}
+                    className="group block border-t border-espresso/10 pt-2.5 transition-colors hover:text-olive"
+                  >
+                    <span className="block text-[11px] font-semibold uppercase tracking-[0.15em] text-espresso/55">
+                      Paznokcie
+                    </span>
+                    <span className="font-serif text-lg text-espresso group-hover:text-olive sm:text-xl">
+                      {nailsPhone}
+                    </span>
+                  </a>
+                </div>
+              </div>
 
               <button
                 onClick={copyAddress}
-                className="group rounded-2xl border border-espresso/15 bg-linen p-6 text-left transition-all duration-300 hover:border-olive/50 hover:bg-espresso/[0.04]"
+                className="group flex flex-col justify-between rounded-2xl border border-espresso/15 bg-linen p-6 text-left transition-all duration-300 hover:border-olive/50 hover:bg-espresso/[0.04]"
               >
                 <span className="flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.15em] text-olive">
                   <Copy className="h-4 w-4" />
